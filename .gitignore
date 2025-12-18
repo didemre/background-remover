@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output files
+output.png
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
